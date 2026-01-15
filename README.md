@@ -1,4 +1,4 @@
-# ping_pong_game
+# Ping Pong Game
 
 A simple browser-based Ping Pong (Pong) game built with HTML, CSS, and JavaScript.
 
