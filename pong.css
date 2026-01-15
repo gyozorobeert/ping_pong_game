@@ -1,0 +1,33 @@
+body {
+  background: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  font-family: sans-serif;
+  color: #fff;
+}
+#gameContainer {
+  background: #000;
+  position: relative;
+  border: 4px solid #fff;
+  border-radius: 8px;
+  width: 700px;
+  height: 400px;
+  box-shadow: 0 0 24px #000 inset;
+  overflow: hidden;
+  user-select: none;
+}
+#score {
+  position: absolute;
+  top: 15px;
+  width: 100%;
+  text-align: center;
+  font-size: 32px;
+  letter-spacing: 10px;
+}
+canvas {
+  display: block;
+  background: transparent;
+}
